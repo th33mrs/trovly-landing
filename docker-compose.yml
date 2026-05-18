@@ -1,0 +1,13 @@
+# ─── trovly-landing local preview ────────────────────────────
+#   make dev   # http://localhost:8080
+services:
+  landing:
+    build: .
+    image: trovly-landing:dev
+    container_name: trovly-landing-dev
+    ports:
+      - "8080:80"
+    volumes:
+      # Hot-reload for HTML edits — overlay the served file.
+      - ./index.html:/usr/share/nginx/html/index.html:ro
+    restart: unless-stopped
