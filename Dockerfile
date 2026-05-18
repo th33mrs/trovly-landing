@@ -1,6 +1,6 @@
 # ─── trovly-landing static server ────────────────────────────
 # Tiny nginx image, used for local dev parity with Cloudflare Pages.
-FROM nginx:1.27-alpine
+FROM nginx:1.31-alpine
 
 # Drop default site
 RUN rm -rf /usr/share/nginx/html/*
